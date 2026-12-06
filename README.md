@@ -17,8 +17,11 @@ Tumblr.com - Literally your best friend when it comes to personalised web decor.
 blinkies.cafe - For making personalised blinkies with whatever you want.
 r9.pm/userbar_generator/ - Personalised userbar maker; adding images doesn't seem to work well for me and/or refuses to let me add one.
 
-As for code, it can get finicky and break if you don't edit it properly. I forget this quite often. I will try to break this down in the most easily digestible way possible:
+As for markdown and code, it can get finicky and break if you don't edit it properly. I forget this quite often. I will try to break this down in the most easily digestible way possible:
 ![](link) - If you used Rentry or similar, this should be very familiar to you. This is used to insert SVGs and image links in your repository's README.
+<div align="direction"> or <p align="direction"> - Changes the direction of images, text, ecetera. In "direction", you're going to replace it with "center", "left", or "right". Depending on which one you used, you're then going to add </div> or </p> after your image or text. If you're having trouble with it, scroll down to check how I've done it.
+$\color{#HEXCODE}{\text{text here}}$ - This is used to color text; for custom colors, choose a color of your choice and grab the hex code.
+<details> <summery>collaspable section</summery> text text text </details> - Adds a collapsible section of your repository's README with whatever you want, About me's, DNI's, anything.
 
 -->
 <div align="center">
@@ -33,14 +36,10 @@ As for code, it can get finicky and break if you don't edit it properly. I forge
 
 <details>
 
-<summary>xtra info</summary>
-
-pretty antisocial, but i'll genuinely happy to talk if you come up to me.  
+<summary>xtra info</summary> pretty antisocial, but i'll genuinely happy to talk if you come up to me.  
 i'm pretty dry at first; don't use tone tags around me, but i'm fine using them around you if you genuinely need them.  
 i like calling all villians, old smg4 fan only recently getting back into the series. i mostly draw while on ponytown.  
-if you want my discord, you can freely ask on my strawpage or
-
-</details>
+if you want my discord, you can freely ask on my atabook. </details>
 
 <details>
 

@@ -34,6 +34,7 @@ $\color{#HEXCODE}{text here}$ - Another way to color text, and I find it is a fa
 <div align="center">rib ⠀ / ⠀ ribs <br> 17 ⠀ && ⠀ celtic</div>
 
 <br>
+<br>
 
 <div align="center"> <details> <summary>Extra info</summary> Antisocial, but interactions appreciated. <br> CAV and returning SMG4 fan. <br> Digital artist. </details> </div>
 

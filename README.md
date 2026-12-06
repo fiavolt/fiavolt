@@ -1,16 +1,27 @@
-## Hi there 👋
+<!-- 
+@fiavolt: Hi, so I know you likely forked my README and/or looking inside the code. Just so you know, I can see exactly who forked it.
+That isn't meant to scare you, because I know you're likely here to use my repository to decorate yours. You're free to do so; I don't care.
 
-<!--
-**fiavolt/fiavolt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Let me go over the resources I use to help you;
+readme-typing-svg.demolab.com/demo/ - This is what I use for the animated text at the top of my README; adjust to your liking.
+sig.grumpybumpers.com - Used for randomly rotating through different images. You need an image hoster for this. Remember your login details.
+filegarden.com - This is an image hosting platform; I absolutely wouldn't recommend imgur, due to different laws in certain countries.
+photopea.com - I use this to make graphics displayed on my README. Mainly only desktop/ipad friendly; tends to crash on mobile devices.
+www5.lunapic.com - Another photo editing website.
+bloggif.com && ezgif.com - Both GIF makers and editors.
+glitterfy.com - Adds glitter/sparkles to your images.
+quickpicturetools.com/en/blur_edges - Gives your images a faded/blurred edge.
+Deviantart.com - Mainly used for things like blinkie and stamp templates. Notable users are Lill-Devil-Melii and her "everything stamps" collection, && Gasara and her "Templates" collection.
+Tumblr.com - Literally your best friend when it comes to personalised web decor. Keywords: #Editblr, #Png, #Png icons, #Graphics, #Web graphics, #Web decor, #Web stamps, #Rentry, #Rentry resources, #Rentryblr, #Rentry stuff, #Rentry Inspo, #Rentry decor, #Carrd, #Carrd resources, #Neocities, #Neocities graphics, #Strawpage, #Blinkies, #Stamps, #Favicon, #Favicons, #Pixels, #Userbar
+blinkies.cafe - For making personalised blinkies with whatever you want.
+r9.pm/userbar_generator/ - Personalised userbar maker; adding images doesn't seem to work well for me and/or refuses to let me add one.
 -->
+<div align="center">
+
+![found a shoe beside the road, found no footprints in the snow.](https://readme-typing-svg.demolab.com?font=Times+New+Roman&duration=4000&pause=800&color=F79DCF&center=true&vCenter=true&width=300&lines=found+a+shoe+beside+the+road;found+no+footprints+in+the+snow)
+
+</div>
+
+<div align="center">volt ⠀ / ⠀ teeth
+  
+17 ⠀ && ⠀ celtic</div> 

@@ -21,21 +21,28 @@ As for markdown and code, it can get finicky and break if you don't edit it prop
 ![](link) - If you used Rentry or similar, this should be very familiar to you. This is used to insert SVGs and image links in your repository's README.
 <div align="direction"> or <p align="direction"> - Changes the direction of images, text, ecetera. In "direction", you're going to replace it with "center", "left", or "right". Depending on which one you used, you're then going to add </div> or </p> after your image or text. If you're having trouble with it, scroll down to check how I've done it.
 $\color{#HEXCODE}{\text{text here}}$ - This is used to color text; for custom colors, choose a color of your choice and grab the hex code.
-$\color{#HEXCODE}{text here}$ - Another way to color text, and I find it is a far more common and effective way to do so. However, I find that with this one it changes the text's font.
+$\color{#HEXCODE}{text here}$ - Another way to color text.
+${\color{#HEXCODE}\textsf{text}}$ Another way to color text.
 <details> <summery>collaspable section</summery> text text text </details> - Adds a collapsible section of your repository's README with whatever you want, About me's, DNI's, anything.
 <br> - To properly break up text and paragraphs.
 -->
-<div align="center">
 
-![found a shoe beside the road, found no footprints in the snow.](https://readme-typing-svg.demolab.com?font=Times+New+Roman&duration=4000&pause=800&color=F79DCF&center=true&vCenter=true&width=300&lines=found+a+shoe+beside+the+road;found+no+footprints+in+the+snow)
+<div align="center">
+  
+![found a shoe beside the road, found no footprints in the snow.](https://readme-typing-svg.demolab.com?font=Times+New+Roman&duration=4000&pause=800&color=214473&center=true&vCenter=true&width=300&lines=found+a+shoe+beside+the+road;found+no+footprints+in+the+snow)
 
 </div>
 
-<div align="center">rib ⠀ / ⠀ ribs <br> 17 ⠀ && ⠀ celtic</div>
+<div align="center">
+  $\color{#00AC60}{\text{This text is custom green}}$
+</div>
 
 <br>
-<br>
 
-<div align="center"> <details> <summary>Extra info</summary> Antisocial, but interactions appreciated. <br> CAV and returning SMG4 fan. <br> Digital artist. </details> </div>
+<div align="center">
+  <details> <summary>extra info</summary> Antisocial, but interactions appreciated. <br> CAV and returning SMG4 fan. <br> Digital artist. </details>
+</div>
 
-<div align="center"> <details> <summary>DNI list</summary> I don't do DNI's. They aren't safe to air out freely on the internet with a bunch of predators. <br> With that being said, you'll know if I don't want to interact with you, because you'll already be blocked. </details> </div>
+<div align="center">
+  <details> <summary>DNI list</summary> I don't do DNI's. They aren't safe to air out freely on the internet with a bunch of predators. <br> With that being said, you'll know if I don't want to interact with you, because you'll already be blocked. </details>
+</div>

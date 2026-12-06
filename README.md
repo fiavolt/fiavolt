@@ -34,7 +34,7 @@ ${\color{#HEXCODE}\textsf{text}}$ Another way to color text.
 </div>
 
 <div align="center">
-  $\color{#00AC60}{\text{This text is custom green}}$
+  $\color{#00AC60}{\text{can you tell im irritated as fuck that this shit isnt working}}$
 </div>
 
 <br>

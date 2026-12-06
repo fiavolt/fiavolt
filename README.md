@@ -27,7 +27,7 @@ As for code, it can get finicky and break if you don't edit it properly. I forge
 
 </div>
 
-<div align="center">volt ⠀ / ⠀ teeth
+<div align="center">rib ⠀ / ⠀ ribs
   
 17 ⠀ && ⠀ celtic</div> 
 

@@ -21,8 +21,8 @@ As for markdown and code, it can get finicky and break if you don't edit it prop
 ![](link) - If you used Rentry or similar, this should be very familiar to you. This is used to insert SVGs and image links in your repository's README.
 <div align="direction"> or <p align="direction"> - Changes the direction of images, text, ecetera. In "direction", you're going to replace it with "center", "left", or "right". Depending on which one you used, you're then going to add </div> or </p> after your image or text. If you're having trouble with it, scroll down to check how I've done it.
 $\color{#HEXCODE}{\text{text here}}$ - This is used to color text; for custom colors, choose a color of your choice and grab the hex code.
+$\color{#HEXCODE}{text here}$ - Another way to color text, and I find it is a far more common and effective way to do so. However, I find that with this one it changes the text's font.
 <details> <summery>collaspable section</summery> text text text </details> - Adds a collapsible section of your repository's README with whatever you want, About me's, DNI's, anything.
-
 -->
 <div align="center">
 

@@ -1,6 +1,7 @@
 <!-- 
 @fiavolt: Hi, so I know you likely forked my README and/or looking inside the code. Just so you know, I can see exactly who forked it.
 That isn't meant to scare you, because I know you're likely here to use my repository to decorate yours. You're free to do so; I don't care.
+Although I'm giving resources and help with README decor, you can totally ignore this and use my actual code below as a reference. Shrugs.
 
 Let me go over the resources I use to help you;
 readme-typing-svg.demolab.com/demo/ - This is what I use for the animated text at the top of my README; adjust to your liking.
@@ -15,6 +16,10 @@ Deviantart.com - Mainly used for things like blinkie and stamp templates. Notabl
 Tumblr.com - Literally your best friend when it comes to personalised web decor. Keywords: #Editblr, #Png, #Png icons, #Graphics, #Web graphics, #Web decor, #Web stamps, #Rentry, #Rentry resources, #Rentryblr, #Rentry stuff, #Rentry Inspo, #Rentry decor, #Carrd, #Carrd resources, #Neocities, #Neocities graphics, #Strawpage, #Blinkies, #Stamps, #Favicon, #Favicons, #Pixels, #Userbar
 blinkies.cafe - For making personalised blinkies with whatever you want.
 r9.pm/userbar_generator/ - Personalised userbar maker; adding images doesn't seem to work well for me and/or refuses to let me add one.
+
+As for code, it can get finicky and break if you don't edit it properly. I forget this quite often. I will try to break this down in the most easily digestible way possible:
+![](link) - If you used Rentry or similar, this should be very familiar to you. This is used to insert SVGs and image links in your repository's README.
+
 -->
 <div align="center">
 
@@ -25,3 +30,23 @@ r9.pm/userbar_generator/ - Personalised userbar maker; adding images doesn't see
 <div align="center">volt ⠀ / ⠀ teeth
   
 17 ⠀ && ⠀ celtic</div> 
+
+<details>
+
+<summary>xtra info</summary>
+
+pretty antisocial, but i'll genuinely happy to talk if you come up to me.  
+i'm pretty dry at first; don't use tone tags around me, but i'm fine using them around you if you genuinely need them.  
+i like calling all villians, old smg4 fan only recently getting back into the series. i mostly draw while on ponytown.  
+if you want my discord, you can freely ask on my strawpage or
+
+</details>
+
+<details>
+
+<summary>dni list</summary>
+
+i don't do dni's. they aren't safe to air out freely on the internet with a bunch of predators.  
+with that being said, you'll know if i don't want to interact with you, because you'll already be blocked.
+
+</details>

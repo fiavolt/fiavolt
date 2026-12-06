@@ -23,6 +23,7 @@ As for markdown and code, it can get finicky and break if you don't edit it prop
 $\color{#HEXCODE}{\text{text here}}$ - This is used to color text; for custom colors, choose a color of your choice and grab the hex code.
 $\color{#HEXCODE}{text here}$ - Another way to color text, and I find it is a far more common and effective way to do so. However, I find that with this one it changes the text's font.
 <details> <summery>collaspable section</summery> text text text </details> - Adds a collapsible section of your repository's README with whatever you want, About me's, DNI's, anything.
+<br> - To properly break up text and paragraphs.
 -->
 <div align="center">
 
@@ -30,22 +31,10 @@ $\color{#HEXCODE}{text here}$ - Another way to color text, and I find it is a fa
 
 </div>
 
-<div align="center">rib ⠀ / ⠀ ribs
-  
-17 ⠀ && ⠀ celtic</div> 
+<div align="center">rib ⠀ / ⠀ ribs <br> 17 ⠀ && ⠀ celtic</div>
 
-<details>
+<br>
 
-<summary>xtra info</summary> pretty antisocial, but i'll genuinely happy to talk if you come up to me.  
-i'm pretty dry at first; don't use tone tags around me, but i'm fine using them around you if you genuinely need them.  
-i like calling all villians, old smg4 fan only recently getting back into the series. i mostly draw while on ponytown.  
-if you want my discord, you can freely ask on my atabook. </details>
+<div align="center"> <details> <summary>Extra info</summary> Antisocial, but interactions appreciated. <br> CAV and returning SMG4 fan. <br> Digital artist. </details> </div>
 
-<details>
-
-<summary>dni list</summary>
-
-i don't do dni's. they aren't safe to air out freely on the internet with a bunch of predators.  
-with that being said, you'll know if i don't want to interact with you, because you'll already be blocked.
-
-</details>
+<div align="center"> <details> <summary>DNI list</summary> I don't do DNI's. They aren't safe to air out freely on the internet with a bunch of predators. <br> With that being said, you'll know if I don't want to interact with you, because you'll already be blocked. </details> </div>

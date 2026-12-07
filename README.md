@@ -29,7 +29,7 @@ ${\color{#HEXCODE}\textsf{text}}$ Another way to color text.
 
 <div align="center">
   
-![found a shoe beside the road, found no footprints in the snow.](https://readme-typing-svg.demolab.com?font=Times+New+Roman&duration=4000&pause=800&color=214473&center=true&vCenter=true&width=300&lines=found+a+shoe+beside+the+road;found+no+footprints+in+the+snow)
+![found a shoe beside the road, found no footprints in the snow.](https://readme-typing-svg.demolab.com?font=Times+New+Roman&duration=4000&pause=800&color=0d3d7c&center=true&vCenter=true&width=300&lines=found+a+shoe+beside+the+road;found+no+footprints+in+the+snow)
 
 </div>
 
